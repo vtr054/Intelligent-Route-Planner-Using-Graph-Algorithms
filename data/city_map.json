@@ -1,0 +1,27 @@
+{
+  "landmarks": [
+    {"name": "Downtown", "x": 5.0, "y": 5.0},
+    {"name": "Uptown", "x": 5.0, "y": 9.0},
+    {"name": "Suburbs", "x": 2.0, "y": 7.0},
+    {"name": "TechPark", "x": 8.0, "y": 7.0},
+    {"name": "Airport", "x": 10.0, "y": 10.0},
+    {"name": "BusinessDistrict", "x": 7.0, "y": 3.0},
+    {"name": "IndustrialArea", "x": 3.0, "y": 2.0},
+    {"name": "Harbor", "x": 1.0, "y": 4.0}
+  ],
+  "roads": [
+    {"source": "Downtown", "target": "Uptown", "distance_km": 4.0, "speed_limit_kmh": 50, "congestion_factor": 1.2},
+    {"source": "Downtown", "target": "BusinessDistrict", "distance_km": 2.5, "speed_limit_kmh": 40, "congestion_factor": 1.0},
+    {"source": "Downtown", "target": "Suburbs", "distance_km": 3.5, "speed_limit_kmh": 60, "congestion_factor": 1.1},
+    {"source": "Downtown", "target": "TechPark", "distance_km": 3.8, "speed_limit_kmh": 60, "congestion_factor": 1.5},
+    {"source": "Uptown", "target": "Suburbs", "distance_km": 3.6, "speed_limit_kmh": 50, "congestion_factor": 1.0},
+    {"source": "Uptown", "target": "TechPark", "distance_km": 3.0, "speed_limit_kmh": 60, "congestion_factor": 1.1},
+    {"source": "Uptown", "target": "Airport", "distance_km": 5.2, "speed_limit_kmh": 80, "congestion_factor": 1.0},
+    {"source": "TechPark", "target": "Airport", "distance_km": 4.5, "speed_limit_kmh": 80, "congestion_factor": 1.3},
+    {"source": "TechPark", "target": "BusinessDistrict", "distance_km": 4.2, "speed_limit_kmh": 50, "congestion_factor": 1.2},
+    {"source": "BusinessDistrict", "target": "IndustrialArea", "distance_km": 4.0, "speed_limit_kmh": 60, "congestion_factor": 1.0},
+    {"source": "IndustrialArea", "target": "Harbor", "distance_km": 2.8, "speed_limit_kmh": 40, "congestion_factor": 1.0},
+    {"source": "Harbor", "target": "Suburbs", "distance_km": 4.1, "speed_limit_kmh": 50, "congestion_factor": 1.0},
+    {"source": "Harbor", "target": "Downtown", "distance_km": 4.2, "speed_limit_kmh": 50, "congestion_factor": 1.0}
+  ]
+}
